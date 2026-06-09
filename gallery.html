@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Gokul</title>
+    <style>
+        /* Cinematic & Retro Styling */
+        body { 
+            font-family: 'Courier New', Courier, monospace; 
+            background-color: #0a0a0a; 
+            color: #e0d8c3; 
+            text-align: center; 
+            margin: 0; 
+            padding: 0; 
+        }
+        nav {
+            background-color: #050505;
+            padding: 15px;
+            border-bottom: 1px solid #333;
+        }
+        nav a {
+            color: #c9a74b;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+        header { 
+            background-color: #141414; 
+            padding: 2rem 1rem; 
+            border-bottom: 2px solid #c9a74b; 
+        }
+        h2 {
+            color: #fff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        .container { 
+            padding: 2rem; 
+            max-width: 1000px; 
+            margin: auto; 
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .image-card {
+            background-color: #111;
+            border: 1px solid #222;
+            padding: 15px;
+            border-radius: 5px;
+            transition: transform 0.3s ease;
+        }
+        .image-card:hover {
+            transform: scale(1.02);
+            border-color: #c9a74b;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: #222;
+            border: 1px dashed #555;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        .image-card h4 {
+            margin: 10px 0 5px 0;
+            color: #c9a74b;
+        }
+        .image-card p {
+            font-size: 0.9rem;
+            color: #999;
+            margin: 0;
+        }
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #555;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Portfolio</a>
+    </nav>
+
+    <header>
+        <h2>Cinematic AI Portfolio</h2>
+        <p>High-Definition Concepts & Edits</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <div class="image-placeholder">[Insert 8K Portrait Image Here]</div>
+                <h4>Hyper-Realistic Studio Portrait</h4>
+                <p>Advanced lighting & detailing</p>
+            </div>
+            
+            <div class="image-card">
+                <div class="image-placeholder">[Insert Action Fan Poster Here]</div>
+                <h4>Action Thriller Concept Poster</h4>
+                <p>Inspired by South Indian cinematic aesthetics</p>
+            </div>
+            
+            <div class="image-card">
+                <div class="image-placeholder">[Insert 90s Retro Image Here]</div>
+                <h4>90s Vintage Aesthetic</h4>
+                <p>Grainy texture with golden hour lighting</p>
+            </div>
+
+            <div class="image-card">
+                <div class="image-placeholder">[Insert Couple Portrait Here]</div>
+                <h4>Romantic Cinematic Edit</h4>
+                <p>Soft focus, terrace backdrop styling</p>
+            </div>
+            
+            <div class="image-card">
+                <div class="image-placeholder">[Insert Group/Friends Image Here]</div>
+                <h4>Crew Feature</h4>
+                <p>Dynamic group posing</p>
+            </div>
+            
+            <div class="image-card">
+                <div class="image-placeholder">[Insert Traditional Portrait Here]</div>
+                <h4>Traditional Family Portrait</h4>
+                <p>Classic setup and aesthetic</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Gokul. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
