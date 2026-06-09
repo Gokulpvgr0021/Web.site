@@ -9,10 +9,26 @@
         body { 
             font-family: 'Courier New', Courier, monospace; 
             background-color: #0a0a0a; 
-            color: #e0d8c3; /* Vintage film tone */
+            color: #e0d8c3; 
             text-align: center; 
             margin: 0; 
             padding: 0; 
+        }
+        nav {
+            background-color: #050505;
+            padding: 15px;
+            border-bottom: 1px solid #333;
+        }
+        nav a {
+            color: #c9a74b;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            color: #fff;
         }
         header { 
             background-color: #141414; 
@@ -74,10 +90,16 @@
             padding: 20px;
             font-size: 0.9rem;
             color: #555;
+            border-top: 1px solid #222;
         }
     </style>
 </head>
 <body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Portfolio</a>
+    </nav>
 
     <header>
         <h1>Gokul</h1>
@@ -88,7 +110,7 @@
         <h2>Welcome to My Space</h2>
         <p>Exploring the intersection of retro 90s aesthetics, hyper-realistic 8K portraits, and cinematic storytelling.</p>
 
-        <h3 style="margin-top: 40px;">Featured Work</h3>
+        <h3 style="margin-top: 40px;">Featured Work Overview</h3>
         <div class="gallery">
             <div class="gallery-item">
                 <h4>Vintage Retro Vibes</h4>
@@ -98,15 +120,17 @@
                 <h4>Cinematic Portraits</h4>
                 <p>High-definition 8K character concepts.</p>
             </div>
-            <div class="gallery-item">
-                <h4>Cinema Tributes</h4>
-                <p>Custom posters and fan-made visual edits.</p>
-            </div>
-            <div class="gallery-item">
-                <h4>Lifestyle & Collabs</h4>
-                <p>Content creation and brand partnerships.</p>
-            </div>
         </div>
+
+        <a href="gallery.html" class="btn">View Full Gallery</a>
+    </div>
+
+    <footer>
+        &copy; 2026 Gokul. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
 
         <a href="#" class="btn">Follow on Instagram</a>
     </div>
